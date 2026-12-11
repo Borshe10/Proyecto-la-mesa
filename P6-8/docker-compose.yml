@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: restaurante
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_prueba_2026
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_restaurante:/var/lib/postgresql/data
+      - ./migraciones:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-restaurante}"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+  runner:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: restaurante
+      PGUSER: postgres
+      PGPASSWORD: postgres_prueba_2026
+      DATA_DIR: /app/datos
+      RELAX_OUTPUT: /app/relax/grupo.txt
+    volumes:
+      - ./relax:/app/relax
+
+volumes:
+  pgdata_restaurante:
