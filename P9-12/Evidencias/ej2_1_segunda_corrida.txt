@@ -1,0 +1,83 @@
+=== 1. Eliminando y recreando la base de datos desde cero ===
+ pg_terminate_backend 
+----------------------
+(0 rows)
+
+DROP DATABASE
+CREATE DATABASE
+=== 2. Ejecutando migraciones en orden ===
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 0
+INSERT 0 0
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+CREATE VIEW
+CREATE VIEW
+DO
+REVOKE
+GRANT
+CREATE VIEW
+=== 3. Poblando las 10 tablas con Poblador.py ===
+Generando datasets CSV normalizados en: /app/datos
+
+  [OK] 01_empleados.csv                 ->   40 registros
+  [OK] 01b_telefonos_empleado.csv       ->   51 registros
+  [OK] 02_meseros.csv                   ->   25 registros
+  [OK] 03_chefs.csv                     ->   15 registros
+  [OK] 04_clientes.csv                  ->  250 registros
+  [OK] 05_telefonos_cliente.csv         ->  310 registros
+  [OK] 06_platillos.csv                 ->  210 registros
+  [OK] 07_asignacion_chef_platillo.csv  ->  311 registros
+  [OK] 08_pedidos.csv                   ->  400 registros
+  [OK] 09_detalle_pedido.csv            -> 1183 registros
+
+Generación finalizada con éxito.
+
+--- BENCHMARK DE RENDIMIENTO (1183 renglones de DETALLE_PEDIDO) ---
+  * Carga masiva con COPY :   21.32 ms
+  * Carga fila por fila   :  190.63 ms
+  * Mejora de velocidad   :     8.9x más rápido con COPY
+
+===========================================================================
+TABLA                        |    CSV | INSERTADOS | OMITIDOS |   TIEMPO
+---------------------------------------------------------------------------
+EMPLEADO                     |     40 |         40 |        0 |   13.3ms
+TELEFONO_EMPLEADO            |     51 |         51 |        0 |    7.0ms
+MESERO                       |     25 |         25 |        0 |    6.6ms
+CHEF                         |     15 |         15 |        0 |    5.9ms
+CLIENTE                      |    250 |        250 |        0 |    6.8ms
+TELEFONO_CLIENTE             |    310 |        310 |        0 |    7.3ms
+PLATILLO                     |    210 |        210 |        0 |    8.2ms
+ASIGNACION_CHEF_PLATILLO     |    311 |        311 |        0 |    9.7ms
+PEDIDO                       |    400 |        400 |        0 |   11.6ms
+DETALLE_PEDIDO               |   1183 |       1183 |        0 |   21.3ms
+===========================================================================
+Carga completada exitosamente en 336.58 ms.
+=== 4. Conteo final de renglones por tabla ===
+          tabla           | renglones 
+--------------------------+-----------
+ asignacion_chef_platillo |       311
+ chef                     |        15
+ cliente                  |       250
+ detalle_pedido           |      1183
+ empleado                 |        40
+ mesero                   |        25
+ pedido                   |       400
+ platillo                 |       210
+ telefono_cliente         |       310
+ telefono_empleado        |        51
+(10 rows)
+
