@@ -9,7 +9,7 @@
   { p.nombre, p.precio | platillo(p) and p.precio > 150 }
   ```
 * **Captura de RelaX:**
-  ![TRC Consulta 1](evidencias/trc-1-1.png)
+  ![TRC Consulta 1](Evidencias/trc-1-1.png)
 * **Consulta SQL equivalente:**
   ```sql
   SELECT DISTINCT p.nombre, p.precio
@@ -27,7 +27,7 @@
   { c.nombre, c.correo | cliente(c) and exists p (pedido(p) and p.id_cliente = c.id_cliente) }
   ```
 * **Captura de RelaX:**
-  ![TRC Consulta 2](evidencias/trc-1-2.png)
+  ![TRC Consulta 2](Evidencias/trc-1-2.png)
 * **Consulta SQL equivalente:**
   ```sql
   SELECT DISTINCT c.nombre, c.correo
@@ -49,7 +49,7 @@
   { e.nombre, e.rfc | empleado(e) and exists m (mesero(m) and m.id_empleado = e.id_empleado and m.turno = 'Vespertino') }
   ```
 * **Captura de RelaX:**
-  ![TRC Consulta 3](evidencias/trc-1-3.png)
+  ![TRC Consulta 3](Evidencias/trc-1-3.png)
 * **Consulta SQL equivalente:**
   ```sql
   SELECT DISTINCT e.nombre, e.rfc
@@ -72,7 +72,7 @@
   { pl.id_platillo, pl.nombre | platillo(pl) and not exists d (detalle_pedido(d) and d.id_platillo = pl.id_platillo) }
   ```
 * **Captura de RelaX:**
-  ![TRC Consulta 4](evidencias/trc-1-4.png)
+  ![TRC Consulta 4](Evidencias/trc-1-4.png)
 * **Consulta SQL equivalente:**
   ```sql
   SELECT DISTINCT pl.id_platillo, pl.nombre
@@ -94,8 +94,8 @@
   { e.id_empleado, e.nombre | empleado(e) and exists c (chef(c) and c.id_empleado = e.id_empleado) and not exists pl (platillo(pl) and pl.precio > 675 and not exists a (asignacion_chef_platillo(a) and a.id_empleado = e.id_empleado and a.id_platillo = pl.id_platillo)) }
   ```
 * **Captura de RelaX:**
-  ![TRC Consulta 5-1](evidencias/trc-1-51.png)
-  ![TRC Consulta 5-2](evidencias/trc-1-52.png)
+  ![TRC Consulta 5-1](Evidencias/trc-1-51.png)
+  ![TRC Consulta 5-2](Evidencias/trc-1-52.png)
 * **Consulta SQL equivalente:**
   ```sql
   SELECT DISTINCT e.id_empleado, e.nombre
