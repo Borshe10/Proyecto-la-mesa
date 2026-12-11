@@ -1,0 +1,206 @@
+group: Restaurante_Normalizado
+description: Muestra referencialmente integra exportada desde PostgreSQL
+
+mesero = {
+  id_empleado, turno
+  1, 'Mixto'
+  2, 'Matutino'
+  3, 'Vespertino'
+  4, 'Matutino'
+  5, 'Matutino'
+  6, 'Mixto'
+  7, 'Matutino'
+  8, 'Mixto'
+  9, 'Mixto'
+  10, 'Matutino'
+}
+
+chef = {
+  id_empleado, anios_experiencia, especialidad
+  26, 16, 'Repostería'
+  27, 16, 'Repostería'
+  28, 20, 'Entradas y Ensaladas'
+  29, 5, 'Cocina Internacional'
+  30, 2, 'Repostería'
+  31, 12, 'Mariscos'
+  32, 3, 'Entradas y Ensaladas'
+  33, 6, 'Pastas'
+  34, 13, 'Repostería'
+  35, 2, 'Repostería'
+}
+
+empleado = {
+  id_empleado, nombre, fecha_contratacion, rfc
+  1, 'Luis Romero Aguilar', '2017-03-15', 'ROAL000327OWP'
+  2, 'Alejandro López Reyes', '2024-09-04', 'LORA830928B7S'
+  3, 'Natalia Sánchez Hernández', '2016-03-25', 'SAHN971017Z1S'
+  4, 'Diego Ruiz Aguilar', '2021-01-07', 'RUAD010513XD4'
+  5, 'Alejandro Hernández Álvarez', '2023-04-04', 'HEAA86081470Y'
+  6, 'Natalia Aguilar Álvarez', '2021-03-14', 'AUAN890518PMQ'
+  7, 'Andrea Méndez Cruz', '2026-08-21', 'MECA9411158QL'
+  8, 'Diego García Morales', '2020-06-12', 'GAMD7609153LN'
+  9, 'Roberto Díaz Pérez', '2020-10-23', 'DIPR8603252PQ'
+  10, 'Andrea Rodríguez Sánchez', '2026-10-25', 'ROSA990405I3S'
+  26, 'Sofía Castillo Castillo', '2020-09-22', 'CACS920811JY2'
+  27, 'Ximena Castillo Rodríguez', '2023-11-06', 'CARX830618WEC'
+  28, 'Paula Ramírez Rodríguez', '2020-11-11', 'RARP8007034JB'
+  29, 'Mariana Flores Ramírez', '2020-08-04', 'FORM9004160Z2'
+  30, 'Ana Vázquez Castillo', '2019-01-25', 'VACA861118YIU'
+  31, 'Mariana Rivera Castillo', '2022-06-19', 'RICM8609037JN'
+  32, 'Miguel Rivera Ortiz', '2022-03-30', 'RIOM951028ILK'
+  33, 'Jorge Chávez Torres', '2020-07-09', 'CATJ000708BO6'
+  34, 'Mariana Martínez Chávez', '2017-08-23', 'MACM800121MWI'
+  35, 'Ana Gómez Ramírez', '2018-08-09', 'GORA780309P2B'
+}
+
+cliente = {
+  id_cliente, nombre, correo, calle, numero, colonia
+  1, 'José Martínez Morales', 'jose.martinez1@gmail.com', 'Calle Durango', '180-B', 'Lindavista'
+  2, 'Natalia Rivera Jiménez', 'natalia.rivera2@hotmail.com', 'Av. Coyoacán', '716', 'Lindavista'
+  3, 'Elena Torres Castillo', 'elena.torres3@ipn.mx', 'Calle Durango', '542', 'Polanco'
+  4, 'Natalia Ruiz Gómez', 'natalia.ruiz4@outlook.com', 'Calle Puebla', '80', 'Del Valle Centro'
+  5, 'Ximena Gómez Chávez', 'ximena.gomez5@ipn.mx', 'Calle Durango', '464', 'Juárez'
+  6, 'Fernanda Cruz Romero', 'fernanda.cruz6@outlook.com', 'Calle Colima', '945', 'Polanco'
+  7, 'Valeria García Ramírez', 'valeria.garcia7@hotmail.com', 'Calle Puebla', '510', 'Coyoacán Centro'
+  8, 'Mariana Díaz Ortiz', 'mariana.diaz8@hotmail.com', 'Calle Durango', '485-A', 'Polanco'
+  9, 'Ximena Jiménez Álvarez', 'ximena.jimenez9@gmail.com', 'Calle Durango', '773', 'Anzures'
+  10, 'Elena Álvarez Rodríguez', 'elena.alvarez10@outlook.com', 'Av. Universidad', '948-A', 'Coyoacán Centro'
+  11, 'Elena Aguilar Gutiérrez', 'elena.aguilar11@outlook.com', 'Calle Durango', '576', 'Coyoacán Centro'
+  12, 'Gabriela López Rodríguez', 'gabriela.lopez12@hotmail.com', 'Av. Insurgentes Sur', '480', 'Juárez'
+  13, 'Sofía Martínez Sánchez', 'sofia.martinez13@outlook.com', 'Calle Puebla', '462-A', 'Portales Norte'
+  14, 'Natalia Chávez Rivera', 'natalia.chavez14@hotmail.com', 'Av. División del Norte', '572 Int. 3', 'Escandón'
+  15, 'Eduardo López Chávez', 'eduardo.lopez15@yahoo.com.mx', 'Av. Coyoacán', '301', 'Nápoles'
+  16, 'Carlos Rivera Ramírez', 'carlos.rivera16@outlook.com', 'Av. Revolución', '218-B', 'Condesa'
+  17, 'Daniela Jiménez González', 'daniela.jimenez17@outlook.com', 'Calle Madero', '507', 'Lindavista'
+  18, 'Valeria Chávez Vázquez', 'valeria.chavez18@outlook.com', 'Av. Reforma', '696', 'Narvarte Poniente'
+  19, 'Luis Torres Morales', 'luis.torres19@ipn.mx', 'Calle Álvaro Obregón', '71-B', 'Portales Norte'
+  20, 'Elena Gómez Gutiérrez', 'elena.gomez20@gmail.com', 'Av. División del Norte', '910 Int. 3', 'Roma Norte'
+}
+
+platillo = {
+  id_platillo, nombre, descripcion, precio
+  1, 'Pasta Alfredo con Camarones al Carbón', 'Preparación artesanal de pasta alfredo con camarones al carbón con ingredientes frescos seleccionados diariamente.', 339.00
+  2, 'Aguachile Verde de la Casa', 'Preparación artesanal de aguachile verde de la casa con ingredientes frescos seleccionados diariamente.', 102.90
+  3, 'Enchiladas Suizas con Salsa Artesanal', 'Preparación artesanal de enchiladas suizas con salsa artesanal con ingredientes frescos seleccionados diariamente.', 255.00
+  4, 'Carpaccio de Res Estilo Gourmet', 'Preparación artesanal de carpaccio de res estilo gourmet con ingredientes frescos seleccionados diariamente.', 174.50
+  5, 'Tostadas de Atún al Carbón', 'Preparación artesanal de tostadas de atún al carbón con ingredientes frescos seleccionados diariamente.', 84.90
+  6, 'Lasagna Bolognesa Tradicional', 'Preparación artesanal de lasagna bolognesa tradicional con ingredientes frescos seleccionados diariamente.', 123.90
+  7, 'Tampiqueña Tradicional Porción Grande', 'Preparación artesanal de tampiqueña tradicional porción grande con ingredientes frescos seleccionados diariamente.', 638.50
+  8, 'Chiles en Nogada del Chef', 'Preparación artesanal de chiles en nogada del chef con ingredientes frescos seleccionados diariamente.', 259.50
+  9, 'Aguachile Verde al Carbón', 'Preparación artesanal de aguachile verde al carbón con ingredientes frescos seleccionados diariamente.', 492.50
+  10, 'Tampiqueña Tradicional de la Casa', 'Preparación artesanal de tampiqueña tradicional de la casa con ingredientes frescos seleccionados diariamente.', 280.50
+  11, 'Sopa Azteca Acompañado con Guarnición', 'Preparación artesanal de sopa azteca acompañado con guarnición con ingredientes frescos seleccionados diariamente.', 520.00
+  12, 'Arrachera a la Parrilla del Chef', 'Preparación artesanal de arrachera a la parrilla del chef con ingredientes frescos seleccionados diariamente.', 346.00
+  13, 'Mole Poblano Porción Grande', 'Preparación artesanal de mole poblano porción grande con ingredientes frescos seleccionados diariamente.', 547.00
+  14, 'Tostadas de Atún Tradicional', 'Preparación artesanal de tostadas de atún tradicional con ingredientes frescos seleccionados diariamente.', 667.00
+  15, 'Cochinita Pibil Especial', 'Preparación artesanal de cochinita pibil especial con ingredientes frescos seleccionados diariamente.', 106.00
+  16, 'Pulpo a las Brasas Acompañado con Guarnición', 'Preparación artesanal de pulpo a las brasas acompañado con guarnición con ingredientes frescos seleccionados diariamente.', 243.00
+  17, 'Lasagna Bolognesa del Chef', 'Preparación artesanal de lasagna bolognesa del chef con ingredientes frescos seleccionados diariamente.', 265.50
+  18, 'Chiles en Nogada Receta Secreta', 'Preparación artesanal de chiles en nogada receta secreta con ingredientes frescos seleccionados diariamente.', 400.90
+  19, 'Ensalada César de la Casa', 'Preparación artesanal de ensalada césar de la casa con ingredientes frescos seleccionados diariamente.', 255.00
+  20, 'Carpaccio de Res Receta Secreta', 'Preparación artesanal de carpaccio de res receta secreta con ingredientes frescos seleccionados diariamente.', 270.90
+}
+
+telefono_empleado = {
+  id_empleado, telefono
+  1, '3327952204'
+  1, '3307179272'
+  2, '8107769592'
+  3, '8146027848'
+  4, '5611603219'
+  4, '3326401250'
+  5, '8169102994'
+  6, '8135510082'
+  7, '5689584420'
+  7, '5659301963'
+  8, '3374467194'
+  8, '3387269196'
+  9, '3366249443'
+  10, '8112413592'
+  26, '5500732087'
+  27, '5682058627'
+  28, '3337134170'
+  29, '8154354501'
+  29, '8163068910'
+  30, '5660630056'
+  31, '5630723023'
+  32, '5538351394'
+  33, '3379450698'
+  33, '3382169133'
+  34, '5545389027'
+}
+
+telefono_cliente = {
+  id_cliente, telefono
+  1, '5655540702'
+  2, '5552392018'
+  2, '5560087210'
+  3, '5541879501'
+  4, '5676444636'
+  5, '5612184063'
+  5, '5647722252'
+  6, '3396142614'
+  6, '5582924363'
+  7, '5509657188'
+  8, '3355561996'
+  9, '5547045563'
+  10, '3306376789'
+  10, '3319862976'
+  11, '3324106409'
+  12, '3374819825'
+  12, '5581649921'
+  13, '3308580120'
+  13, '5670326989'
+  14, '5674550153'
+  15, '3353042630'
+  15, '8156989115'
+  16, '5594119596'
+  17, '5675408594'
+  18, '8176991553'
+}
+
+asignacion_chef_platillo = {
+  id_empleado, id_platillo, fecha_asignacion
+  26, 1, '2025-09-01'
+  28, 2, '2021-07-27'
+  28, 3, '2023-08-05'
+  33, 4, '2023-04-03'
+  34, 5, '2017-10-20'
+  35, 5, '2022-09-23'
+  32, 7, '2024-12-12'
+  32, 8, '2022-04-10'
+  29, 10, '2025-08-22'
+  34, 12, '2020-06-25'
+  29, 13, '2023-04-08'
+  31, 15, '2025-11-04'
+  27, 16, '2023-12-03'
+  35, 18, '2025-01-28'
+  33, 19, '2025-08-20'
+  34, 19, '2020-08-13'
+  27, 20, '2025-06-11'
+  29, 20, '2021-03-07'
+}
+
+pedido = {
+  id_pedido, fecha_hora, id_cliente, id_mesero
+  16, '2025-12-16 16:43:07', 5, 5
+  34, '2026-09-29 14:22:43', 5, 2
+  107, '2026-05-22 19:15:09', 11, 3
+  145, '2026-02-15 18:16:27', 19, 3
+  147, '2026-07-28 18:28:13', 12, 8
+  154, '2026-02-11 15:13:55', 11, 1
+  155, '2026-02-19 19:51:58', 17, 9
+  278, '2026-10-16 19:52:25', 11, 10
+  357, '2026-06-08 20:20:28', 11, 5
+}
+
+detalle_pedido = {
+  id_pedido, id_platillo, cantidad, precio_unitario
+  34, 3, 5, 255.00
+  107, 17, 4, 265.50
+  147, 2, 4, 102.90
+  147, 18, 5, 400.90
+  154, 18, 5, 400.90
+  155, 18, 3, 400.90
+}
+
