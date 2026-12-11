@@ -1,0 +1,45 @@
+ id_platillo |                        nombre                        | precio 
+-------------+------------------------------------------------------+--------
+         135 | Mole Poblano al Carbón                               | 195.90
+          52 | Arrachera a la Parrilla Acompañado con Guarnición    | 193.50
+          34 | Barbacoa de Borrego de la Casa                       | 178.50
+           4 | Carpaccio de Res Estilo Gourmet                      | 174.50
+          79 | Cochinita Pibil Tradicional                          | 173.50
+         120 | Cochinita Pibil al Carbón                            | 170.00
+         171 | Camarones al Mojo de Ajo al Carbón                   | 162.90
+         133 | Tiramisú Clásico Estilo Gourmet                      | 161.50
+         170 | Pasta Alfredo con Camarones Receta Secreta           | 160.50
+          60 | Pulpo a las Brasas Especial                          | 159.90
+         177 | Rib Eye 400g de la Casa                              | 158.50
+         172 | Pastel de Tres Leches Receta Secreta                 | 158.00
+          26 | Sopes de Chorizo de la Casa                          | 157.00
+          29 | Sopes de Chorizo Acompañado con Guarnición           | 152.50
+         106 | Churros con Cajeta al Carbón                         | 144.90
+         188 | Hamburguesa Artesanal Acompañado con Guarnición      | 142.90
+         126 | Pasta Alfredo con Camarones Porción Grande           | 140.50
+          69 | Pulpo a las Brasas Estilo Gourmet                    | 138.50
+         112 | Tostadas de Atún Estilo Gourmet                      | 137.90
+         148 | Arrachera a la Parrilla Estilo Gourmet               | 133.90
+         175 | Mole Poblano Tradicional                             | 125.50
+           6 | Lasagna Bolognesa Tradicional                        | 123.90
+         141 | Tostadas de Atún de la Casa                          | 122.90
+         101 | Aguachile Verde Porción Grande                       | 115.50
+         153 | Ensalada César del Chef                              | 113.00
+          64 | Salmón a las Finas Hierbas Acompañado con Guarnición | 112.00
+         205 | Mole Poblano con Salsa Artesanal                     | 106.50
+          40 | Pasta Alfredo con Camarones de la Casa               | 106.50
+          15 | Cochinita Pibil Especial                             | 106.00
+           2 | Aguachile Verde de la Casa                           | 102.90
+          86 | Ceviche Peruano Porción Grande                       |  94.50
+(31 rows)
+
+ id_empleado |         nombre          | fecha_contratacion |      rfc      
+-------------+-------------------------+--------------------+---------------
+          23 | Fernando Martínez Pérez | 2024-10-07         | MAPF010106LHX
+          19 | Andrea Mendoza Ortiz    | 2025-02-11         | MEOA961112CZC
+          14 | Andrea Martínez Ortiz   | 2026-01-25         | MAOA790526IAI
+          22 | María Gómez Flores      | 2026-02-01         | GOFM910107ERL
+          15 | David Morales Sánchez   | 2026-04-05         | MOSD8501223GO
+           7 | Andrea Méndez Cruz      | 2026-08-21         | MECA9411158QL
+(6 rows)
+

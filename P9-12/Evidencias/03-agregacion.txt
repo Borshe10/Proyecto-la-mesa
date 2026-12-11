@@ -1,0 +1,221 @@
+   turno    | pedidos_atendidos | ingreso_total | promedio_linea 
+------------+-------------------+---------------+----------------
+ Matutino   |               191 |     654022.80 |        1180.55
+ Mixto      |               160 |     506852.60 |        1087.67
+ Vespertino |                49 |     173297.60 |        1063.18
+(3 rows)
+
+ id_platillo |                        nombre                        | unidades_vendidas | recaudado 
+-------------+------------------------------------------------------+-------------------+-----------
+          87 | Chiles en Nogada Porción Grande                      |                41 |  14514.00
+         121 | Pulpo a las Brasas Porción Grande                    |                40 |  14556.00
+          94 | Pulpo a las Brasas con Salsa Artesanal               |                40 |  23796.00
+          18 | Chiles en Nogada Receta Secreta                      |                37 |  14833.30
+          62 | Salmón a las Finas Hierbas de la Casa                |                36 |  21276.00
+         167 | Flan Napolitano de la Casa                           |                35 |   7192.50
+          46 | Sopa Azteca del Chef                                 |                34 |  17561.00
+          32 | Aguachile Verde Especial                             |                34 |   7272.60
+          43 | Pozole Rojo Acompañado con Guarnición                |                33 |   2392.50
+         209 | Enchiladas Suizas al Carbón                          |                33 |  11414.70
+         138 | Sopes de Chorizo con Salsa Artesanal                 |                32 |  18012.80
+         194 | Ensalada César al Carbón                             |                32 |  16112.00
+          30 | Tiramisú Clásico de la Casa                          |                31 |  14105.00
+          95 | Pozole Rojo del Chef                                 |                31 |  17747.50
+          17 | Lasagna Bolognesa del Chef                           |                31 |   8230.50
+         191 | Filete Mignon Tradicional                            |                31 |  15453.50
+          99 | Arrachera a la Parrilla Tradicional                  |                30 |  18060.00
+         122 | Tampiqueña Tradicional Estilo Gourmet                |                29 |  16472.00
+          45 | Tostadas de Atún Porción Grande                      |                29 |  19195.10
+         104 | Hamburguesa Artesanal al Carbón                      |                28 |   9702.00
+         159 | Tacos al Pastor Acompañado con Guarnición            |                28 |   2254.00
+         205 | Mole Poblano con Salsa Artesanal                     |                28 |   2982.00
+         147 | Churros con Cajeta Porción Grande                    |                27 |  13500.00
+         144 | Pastel de Tres Leches de la Casa                     |                27 |   9474.30
+         105 | Pastel de Tres Leches del Chef                       |                27 |   7557.30
+          90 | Lasagna Bolognesa de la Casa                         |                27 |  13081.50
+         123 | Tampiqueña Tradicional Receta Secreta                |                26 |  12607.40
+         137 | Quesadillas de Flor de la Casa                       |                26 |   2106.00
+         203 | Pasta Alfredo con Camarones Estilo Gourmet           |                25 |   8647.50
+          35 | Ceviche Peruano Tradicional                          |                25 |  10097.50
+          80 | Crema de Elote con Salsa Artesanal                   |                25 |  13775.00
+          47 | Sopes de Chorizo Porción Grande                      |                25 |   8547.50
+          22 | Carpaccio de Res Tradicional                         |                25 |  10125.00
+          24 | Flan Napolitano al Carbón                            |                24 |  14664.00
+         157 | Mole Poblano del Chef                                |                24 |  13464.00
+           8 | Chiles en Nogada del Chef                            |                24 |   6228.00
+          53 | Barbacoa de Borrego Acompañado con Guarnición        |                24 |   9792.00
+           5 | Tostadas de Atún al Carbón                           |                23 |   1952.70
+         156 | Lasagna Bolognesa Porción Grande                     |                23 |   5048.50
+         108 | Churros con Cajeta con Salsa Artesanal               |                23 |   1630.70
+         206 | Chiles en Nogada Acompañado con Guarnición           |                23 |  12325.70
+         102 | Enchiladas Suizas del Chef                           |                23 |  11005.50
+         163 | Sopa Azteca Tradicional                              |                23 |  13995.50
+           4 | Carpaccio de Res Estilo Gourmet                      |                23 |   4013.50
+          57 | Crema de Elote Tradicional                           |                23 |  11152.70
+         143 | Cochinita Pibil Receta Secreta                       |                22 |  11811.80
+          77 | Filete Mignon del Chef                               |                22 |   8294.00
+         204 | Chiles en Nogada Estilo Gourmet                      |                22 |   5005.00
+          49 | Sopa Azteca Estilo Gourmet                           |                22 |   9567.80
+         136 | Rib Eye 400g Especial                                |                22 |   8951.80
+          26 | Sopes de Chorizo de la Casa                          |                22 |   3454.00
+          16 | Pulpo a las Brasas Acompañado con Guarnición         |                22 |   5346.00
+          58 | Lasagna Bolognesa al Carbón                          |                21 |  11959.50
+         128 | Quesadillas de Flor al Carbón                        |                21 |   9051.00
+         158 | Flan Napolitano Porción Grande                       |                21 |   9174.90
+          44 | Sopa Azteca Receta Secreta                           |                21 |  13857.90
+          70 | Flan Napolitano del Chef                             |                21 |  11665.50
+         140 | Quesadillas de Flor Porción Grande                   |                21 |   7518.00
+         197 | Barbacoa de Borrego Estilo Gourmet                   |                20 |   7378.00
+          23 | Arrachera a la Parrilla Receta Secreta               |                20 |   5830.00
+         184 | Mole Poblano Estilo Gourmet                          |                20 |   9480.00
+          71 | Cochinita Pibil Porción Grande                       |                20 |   1490.00
+         114 | Filete Mignon Especial                               |                20 |   8240.00
+         149 | Carpaccio de Res Especial                            |                20 |   8800.00
+         200 | Carpaccio de Res al Carbón                           |                20 |  10218.00
+         103 | Camarones al Mojo de Ajo Porción Grande              |                20 |   6738.00
+          19 | Ensalada César de la Casa                            |                20 |   5100.00
+          91 | Pastel de Tres Leches Acompañado con Guarnición      |                20 |  10450.00
+          41 | Churros con Cajeta Acompañado con Guarnición         |                20 |   8970.00
+         162 | Carpaccio de Res de la Casa                          |                19 |   4968.50
+          38 | Salmón a las Finas Hierbas Estilo Gourmet            |                19 |   9091.50
+         135 | Mole Poblano al Carbón                               |                19 |   3722.10
+         183 | Mole Poblano Especial                                |                19 |   4854.50
+          66 | Pulpo a las Brasas al Carbón                         |                19 |  11818.00
+         168 | Quesadillas de Flor Receta Secreta                   |                19 |   3931.10
+          93 | Sopes de Chorizo al Carbón                           |                19 |  11894.00
+         201 | Tampiqueña Tradicional del Chef                      |                19 |   9205.50
+         119 | Quesadillas de Flor Estilo Gourmet                   |                19 |   5130.00
+          13 | Mole Poblano Porción Grande                          |                19 |  10393.00
+         118 | Rib Eye 400g Tradicional                             |                19 |   8540.50
+         100 | Ensalada César Receta Secreta                        |                18 |  11511.00
+           3 | Enchiladas Suizas con Salsa Artesanal                |                18 |   4590.00
+          50 | Barbacoa de Borrego Especial                         |                18 |   1539.00
+         129 | Pozole Rojo de la Casa                               |                18 |   5643.00
+         148 | Arrachera a la Parrilla Estilo Gourmet               |                18 |   2410.20
+          15 | Cochinita Pibil Especial                             |                18 |   1908.00
+         125 | Rib Eye 400g Acompañado con Guarnición               |                18 |   6561.00
+         130 | Aguachile Verde Receta Secreta                       |                17 |   8602.00
+         192 | Filete Mignon Acompañado con Guarnición              |                17 |  10412.50
+           2 | Aguachile Verde de la Casa                           |                17 |   1749.30
+         155 | Camarones al Mojo de Ajo Estilo Gourmet              |                17 |   4486.30
+         199 | Chiles en Nogada de la Casa                          |                17 |  10982.00
+          36 | Cochinita Pibil de la Casa                           |                17 |   3434.00
+          92 | Salmón a las Finas Hierbas al Carbón                 |                17 |   5890.50
+         172 | Pastel de Tres Leches Receta Secreta                 |                17 |   2686.00
+          72 | Barbacoa de Borrego Porción Grande                   |                17 |   5576.00
+         188 | Hamburguesa Artesanal Acompañado con Guarnición      |                16 |   2286.40
+         185 | Cochinita Pibil Acompañado con Guarnición            |                16 |   5248.00
+          75 | Salmón a las Finas Hierbas Receta Secreta            |                16 |   6016.00
+         111 | Tiramisú Clásico Receta Secreta                      |                16 |   4782.40
+         113 | Aguachile Verde Estilo Gourmet                       |                16 |   3950.40
+         115 | Tostadas de Atún con Salsa Artesanal                 |                16 |   5976.00
+          64 | Salmón a las Finas Hierbas Acompañado con Guarnición |                16 |   1792.00
+          73 | Pozole Rojo al Carbón                                |                16 |   4736.00
+         150 | Camarones al Mojo de Ajo Tradicional                 |                16 |   3694.40
+         202 | Tampiqueña Tradicional con Salsa Artesanal           |                16 |   7824.00
+          31 | Pozole Rojo Tradicional                              |                16 |   6014.40
+          56 | Pastel de Tres Leches al Carbón                      |                16 |   8382.40
+         146 | Arrachera a la Parrilla de la Casa                   |                16 |   7336.00
+         186 | Barbacoa de Borrego al Carbón                        |                15 |   5932.50
+         177 | Rib Eye 400g de la Casa                              |                15 |   2377.50
+         182 | Flan Napolitano Tradicional                          |                15 |   3733.50
+         107 | Chiles en Nogada Especial                            |                15 |   9502.50
+         190 | Quesadillas de Flor Especial                         |                15 |   5908.50
+         166 | Churros con Cajeta del Chef                          |                15 |   9892.50
+         161 | Ceviche Peruano del Chef                             |                15 |   5218.50
+         164 | Pozole Rojo con Salsa Artesanal                      |                15 |   4170.00
+         196 | Carpaccio de Res Porción Grande                      |                15 |   9148.50
+          68 | Salmón a las Finas Hierbas del Chef                  |                15 |   9037.50
+         187 | Pulpo a las Brasas Receta Secreta                    |                15 |   4500.00
+          81 | Sopes de Chorizo del Chef                            |                15 |   6232.50
+         145 | Mole Poblano Acompañado con Guarnición               |                15 |   5152.50
+         151 | Tampiqueña Tradicional Acompañado con Guarnición     |                15 |   4708.50
+          33 | Filete Mignon Porción Grande                         |                15 |   8565.00
+          84 | Crema de Elote del Chef                              |                14 |   4781.00
+          61 | Tiramisú Clásico al Carbón                           |                14 |   3164.00
+          54 | Quesadillas de Flor Tradicional                      |                14 |   3087.00
+           7 | Tampiqueña Tradicional Porción Grande                |                14 |   8939.00
+          78 | Ceviche Peruano con Salsa Artesanal                  |                14 |   4702.60
+          98 | Camarones al Mojo de Ajo Receta Secreta              |                14 |   3304.00
+         198 | Ceviche Peruano al Carbón                            |                14 |   7952.00
+         124 | Pasta Alfredo con Camarones Especial                 |                14 |   5964.00
+          12 | Arrachera a la Parrilla del Chef                     |                14 |   4844.00
+         132 | Hamburguesa Artesanal con Salsa Artesanal            |                14 |   1169.00
+         112 | Tostadas de Atún Estilo Gourmet                      |                14 |   1930.60
+         109 | Ceviche Peruano Acompañado con Guarnición            |                14 |   3521.00
+         210 | Crema de Elote de la Casa                            |                14 |   6340.60
+         133 | Tiramisú Clásico Estilo Gourmet                      |                14 |   2261.00
+         171 | Camarones al Mojo de Ajo al Carbón                   |                14 |   2280.60
+         165 | Cochinita Pibil del Chef                             |                14 |   6942.60
+         142 | Ensalada César Tradicional                           |                14 |   5108.60
+         170 | Pasta Alfredo con Camarones Receta Secreta           |                14 |   2247.00
+         180 | Salmón a las Finas Hierbas Porción Grande            |                14 |   7082.60
+         181 | Quesadillas de Flor Acompañado con Guarnición        |                13 |   2949.70
+          39 | Carpaccio de Res del Chef                            |                13 |   8396.70
+         175 | Mole Poblano Tradicional                             |                13 |   1631.50
+         116 | Sopa Azteca Porción Grande                           |                13 |   6025.50
+          48 | Sopes de Chorizo Tradicional                         |                13 |   2626.00
+         153 | Ensalada César del Chef                              |                13 |   1469.00
+          74 | Churros con Cajeta Estilo Gourmet                    |                13 |   8807.50
+          29 | Sopes de Chorizo Acompañado con Guarnición           |                13 |   1982.50
+         176 | Filete Mignon con Salsa Artesanal                    |                13 |   2866.50
+          76 | Sopa Azteca de la Casa                               |                12 |   7458.00
+          25 | Salmón a las Finas Hierbas Tradicional               |                12 |   4716.00
+         189 | Filete Mignon al Carbón                              |                12 |   2676.00
+          89 | Sopes de Chorizo Receta Secreta                      |                12 |   4906.80
+         193 | Tacos al Pastor Especial                             |                12 |    804.00
+          97 | Enchiladas Suizas Porción Grande                     |                12 |   7050.00
+         179 | Crema de Elote al Carbón                             |                12 |   5712.00
+         134 | Tiramisú Clásico del Chef                            |                12 |   6876.00
+         106 | Churros con Cajeta al Carbón                         |                12 |   1738.80
+          69 | Pulpo a las Brasas Estilo Gourmet                    |                11 |   1523.50
+         139 | Arrachera a la Parrilla con Salsa Artesanal          |                11 |   6774.90
+          79 | Cochinita Pibil Tradicional                          |                11 |   1908.50
+          27 | Ensalada César Especial                              |                11 |   4222.90
+         160 | Flan Napolitano Receta Secreta                       |                11 |   6950.90
+          37 | Rib Eye 400g Porción Grande                          |                11 |   2299.00
+         110 | Pasta Alfredo con Camarones con Salsa Artesanal      |                11 |   3993.00
+          86 | Ceviche Peruano Porción Grande                       |                11 |   1039.50
+         195 | Flan Napolitano con Salsa Artesanal                  |                11 |   3696.00
+         126 | Pasta Alfredo con Camarones Porción Grande           |                11 |   1545.50
+           6 | Lasagna Bolognesa Tradicional                        |                10 |   1239.00
+          83 | Chiles en Nogada Tradicional                         |                10 |   3839.00
+         141 | Tostadas de Atún de la Casa                          |                10 |   1229.00
+         101 | Aguachile Verde Porción Grande                       |                10 |   1155.00
+           9 | Aguachile Verde al Carbón                            |                10 |   4925.00
+          88 | Quesadillas de Flor con Salsa Artesanal              |                10 |   2875.00
+          59 | Aguachile Verde Acompañado con Guarnición            |                10 |   4695.00
+         173 | Enchiladas Suizas Especial                           |                 9 |   4985.10
+          42 | Camarones al Mojo de Ajo Acompañado con Guarnición   |                 9 |   2029.50
+         169 | Hamburguesa Artesanal Especial                       |                 9 |   4932.00
+          60 | Pulpo a las Brasas Especial                          |                 9 |   1439.10
+          20 | Carpaccio de Res Receta Secreta                      |                 9 |   2438.10
+         127 | Camarones al Mojo de Ajo del Chef                    |                 9 |   3262.50
+          40 | Pasta Alfredo con Camarones de la Casa               |                 9 |    958.50
+          55 | Lasagna Bolognesa Especial                           |                 9 |   2114.10
+         207 | Tacos al Pastor al Carbón                            |                 8 |   3796.00
+          67 | Tacos al Pastor Receta Secreta                       |                 8 |   5100.00
+         178 | Tostadas de Atún del Chef                            |                 8 |   2012.00
+          63 | Pozole Rojo Receta Secreta                           |                 8 |   3804.00
+          14 | Tostadas de Atún Tradicional                         |                 8 |   5336.00
+         208 | Tiramisú Clásico Tradicional                         |                 8 |   1840.00
+          52 | Arrachera a la Parrilla Acompañado con Guarnición    |                 8 |   1548.00
+          34 | Barbacoa de Borrego de la Casa                       |                 7 |   1249.50
+         131 | Enchiladas Suizas de la Casa                         |                 7 |   1935.50
+         117 | Arrachera a la Parrilla Especial                     |                 7 |   1697.50
+          11 | Sopa Azteca Acompañado con Guarnición                |                 7 |   3640.00
+           1 | Pasta Alfredo con Camarones al Carbón                |                 7 |   2373.00
+          21 | Lasagna Bolognesa Acompañado con Guarnición          |                 6 |   3999.00
+          65 | Tostadas de Atún Acompañado con Guarnición           |                 6 |   1989.00
+         154 | Enchiladas Suizas Estilo Gourmet                     |                 6 |   2565.00
+          51 | Filete Mignon de la Casa                             |                 5 |   2285.00
+          82 | Sopes de Chorizo Especial                            |                 5 |   1992.50
+         152 | Sopes de Chorizo Estilo Gourmet                      |                 4 |   1575.60
+          28 | Churros con Cajeta de la Casa                        |                 4 |   1827.60
+         174 | Barbacoa de Borrego Tradicional                      |                 4 |    879.60
+         120 | Cochinita Pibil al Carbón                            |                 3 |    510.00
+          85 | Chiles en Nogada con Salsa Artesanal                 |                 3 |    642.00
+          10 | Tampiqueña Tradicional de la Casa                    |                 2 |    561.00
+          96 | Barbacoa de Borrego con Salsa Artesanal              |                 2 |    706.00
+(210 rows)
+

@@ -1,0 +1,169 @@
+ id_platillo |                     nombre                      | precio 
+-------------+-------------------------------------------------+--------
+          74 | Churros con Cajeta Estilo Gourmet               | 677.50
+          14 | Tostadas de Atún Tradicional                    | 667.00
+          21 | Lasagna Bolognesa Acompañado con Guarnición     | 666.50
+          45 | Tostadas de Atún Porción Grande                 | 661.90
+          44 | Sopa Azteca Receta Secreta                      | 659.90
+         166 | Churros con Cajeta del Chef                     | 659.50
+         199 | Chiles en Nogada de la Casa                     | 646.00
+          39 | Carpaccio de Res del Chef                       | 645.90
+         100 | Ensalada César Receta Secreta                   | 639.50
+           7 | Tampiqueña Tradicional Porción Grande           | 638.50
+          67 | Tacos al Pastor Receta Secreta                  | 637.50
+         107 | Chiles en Nogada Especial                       | 633.50
+         160 | Flan Napolitano Receta Secreta                  | 631.90
+          93 | Sopes de Chorizo al Carbón                      | 626.00
+          66 | Pulpo a las Brasas al Carbón                    | 622.00
+          76 | Sopa Azteca de la Casa                          | 621.50
+         139 | Arrachera a la Parrilla con Salsa Artesanal     | 615.90
+         192 | Filete Mignon Acompañado con Guarnición         | 612.50
+          24 | Flan Napolitano al Carbón                       | 611.00
+         196 | Carpaccio de Res Porción Grande                 | 609.90
+         163 | Sopa Azteca Tradicional                         | 608.50
+          68 | Salmón a las Finas Hierbas del Chef             | 602.50
+          99 | Arrachera a la Parrilla Tradicional             | 602.00
+          94 | Pulpo a las Brasas con Salsa Artesanal          | 594.90
+          62 | Salmón a las Finas Hierbas de la Casa           | 591.00
+          97 | Enchiladas Suizas Porción Grande                | 587.50
+         134 | Tiramisú Clásico del Chef                       | 573.00
+          95 | Pozole Rojo del Chef                            | 572.50
+          33 | Filete Mignon Porción Grande                    | 571.00
+          58 | Lasagna Bolognesa al Carbón                     | 569.50
+         198 | Ceviche Peruano al Carbón                       | 568.00
+         122 | Tampiqueña Tradicional Estilo Gourmet           | 568.00
+         138 | Sopes de Chorizo con Salsa Artesanal            | 562.90
+         157 | Mole Poblano del Chef                           | 561.00
+          70 | Flan Napolitano del Chef                        | 555.50
+         173 | Enchiladas Suizas Especial                      | 553.90
+          80 | Crema de Elote con Salsa Artesanal              | 551.00
+         169 | Hamburguesa Artesanal Especial                  | 548.00
+          13 | Mole Poblano Porción Grande                     | 547.00
+         143 | Cochinita Pibil Receta Secreta                  | 536.90
+         206 | Chiles en Nogada Acompañado con Guarnición      | 535.90
+          56 | Pastel de Tres Leches al Carbón                 | 523.90
+          91 | Pastel de Tres Leches Acompañado con Guarnición | 522.50
+          11 | Sopa Azteca Acompañado con Guarnición           | 520.00
+          46 | Sopa Azteca del Chef                            | 516.50
+         200 | Carpaccio de Res al Carbón                      | 510.90
+         130 | Aguachile Verde Receta Secreta                  | 506.00
+         180 | Salmón a las Finas Hierbas Porción Grande       | 505.90
+         194 | Ensalada César al Carbón                        | 503.50
+         147 | Churros con Cajeta Porción Grande               | 500.00
+         191 | Filete Mignon Tradicional                       | 498.50
+         165 | Cochinita Pibil del Chef                        | 495.90
+           9 | Aguachile Verde al Carbón                       | 492.50
+         202 | Tampiqueña Tradicional con Salsa Artesanal      | 489.00
+         123 | Tampiqueña Tradicional Receta Secreta           | 484.90
+          57 | Crema de Elote Tradicional                      | 484.90
+         201 | Tampiqueña Tradicional del Chef                 | 484.50
+          90 | Lasagna Bolognesa de la Casa                    | 484.50
+         102 | Enchiladas Suizas del Chef                      | 478.50
+          38 | Salmón a las Finas Hierbas Estilo Gourmet       | 478.50
+         179 | Crema de Elote al Carbón                        | 476.00
+          63 | Pozole Rojo Receta Secreta                      | 475.50
+         207 | Tacos al Pastor al Carbón                       | 474.50
+         184 | Mole Poblano Estilo Gourmet                     | 474.00
+          59 | Aguachile Verde Acompañado con Guarnición       | 469.50
+         116 | Sopa Azteca Porción Grande                      | 463.50
+         146 | Arrachera a la Parrilla de la Casa              | 458.50
+          51 | Filete Mignon de la Casa                        | 457.00
+          28 | Churros con Cajeta de la Casa                   | 456.90
+          30 | Tiramisú Clásico de la Casa                     | 455.00
+         210 | Crema de Elote de la Casa                       | 452.90
+         118 | Rib Eye 400g Tradicional                        | 449.50
+          41 | Churros con Cajeta Acompañado con Guarnición    | 448.50
+         149 | Carpaccio de Res Especial                       | 440.00
+         158 | Flan Napolitano Porción Grande                  | 436.90
+          49 | Sopa Azteca Estilo Gourmet                      | 434.90
+         128 | Quesadillas de Flor al Carbón                   | 431.00
+         154 | Enchiladas Suizas Estilo Gourmet                | 427.50
+         124 | Pasta Alfredo con Camarones Especial            | 426.00
+          81 | Sopes de Chorizo del Chef                       | 415.50
+         114 | Filete Mignon Especial                          | 412.00
+          89 | Sopes de Chorizo Receta Secreta                 | 408.90
+          53 | Barbacoa de Borrego Acompañado con Guarnición   | 408.00
+         136 | Rib Eye 400g Especial                           | 406.90
+          22 | Carpaccio de Res Tradicional                    | 405.00
+          35 | Ceviche Peruano Tradicional                     | 403.90
+          18 | Chiles en Nogada Receta Secreta                 | 400.90
+          82 | Sopes de Chorizo Especial                       | 398.50
+         186 | Barbacoa de Borrego al Carbón                   | 395.50
+         190 | Quesadillas de Flor Especial                    | 393.90
+         152 | Sopes de Chorizo Estilo Gourmet                 | 393.90
+          25 | Salmón a las Finas Hierbas Tradicional          | 393.00
+          83 | Chiles en Nogada Tradicional                    | 383.90
+          27 | Ensalada César Especial                         | 383.90
+          77 | Filete Mignon del Chef                          | 377.00
+          75 | Salmón a las Finas Hierbas Receta Secreta       | 376.00
+          31 | Pozole Rojo Tradicional                         | 375.90
+         115 | Tostadas de Atún con Salsa Artesanal            | 373.50
+         197 | Barbacoa de Borrego Estilo Gourmet              | 368.90
+         142 | Ensalada César Tradicional                      | 364.90
+         125 | Rib Eye 400g Acompañado con Guarnición          | 364.50
+         121 | Pulpo a las Brasas Porción Grande               | 363.90
+         110 | Pasta Alfredo con Camarones con Salsa Artesanal | 363.00
+         127 | Camarones al Mojo de Ajo del Chef               | 362.50
+(104 rows)
+
+ id_cliente |           nombre            |              correo              
+------------+-----------------------------+----------------------------------
+          3 | Elena Torres Castillo       | elena.torres3@ipn.mx
+          9 | Ximena Jiménez Álvarez      | ximena.jimenez9@gmail.com
+         10 | Elena Álvarez Rodríguez     | elena.alvarez10@outlook.com
+         13 | Sofía Martínez Sánchez      | sofia.martinez13@outlook.com
+         16 | Carlos Rivera Ramírez       | carlos.rivera16@outlook.com
+         18 | Valeria Chávez Vázquez      | valeria.chavez18@outlook.com
+         21 | Paula Gómez Mendoza         | paula.gomez21@outlook.com
+         27 | Miguel Ruiz Mendoza         | miguel.ruiz27@yahoo.com.mx
+         28 | Roberto Gutiérrez Gutiérrez | roberto.gutierrez28@gmail.com
+         33 | Miguel Rivera Rivera        | miguel.rivera33@yahoo.com.mx
+         36 | Mariana Chávez Rivera       | mariana.chavez36@hotmail.com
+         41 | David Castillo Moreno       | david.castillo41@outlook.com
+         44 | Luis Ortiz Flores           | luis.ortiz44@hotmail.com
+         45 | Juan Gutiérrez Méndez       | juan.gutierrez45@gmail.com
+         51 | Roberto Ortiz Álvarez       | roberto.ortiz51@ipn.mx
+         57 | Diego Pérez Mendoza         | diego.perez57@hotmail.com
+         62 | Ricardo Castillo Pérez      | ricardo.castillo62@gmail.com
+         63 | María Castillo Sánchez      | maria.castillo63@outlook.com
+         70 | Diego Martínez Flores       | diego.martinez70@hotmail.com
+         76 | Carlos Jiménez González     | carlos.jimenez76@hotmail.com
+         78 | Ximena Flores Gómez         | ximena.flores78@outlook.com
+         79 | Roberto Ruiz Reyes          | roberto.ruiz79@gmail.com
+         80 | Ximena Morales Méndez       | ximena.morales80@outlook.com
+         83 | Jorge Martínez Jiménez      | jorge.martinez83@outlook.com
+         90 | Miguel Sánchez Cruz         | miguel.sanchez90@yahoo.com.mx
+         91 | Fernando Díaz Hernández     | fernando.diaz91@ipn.mx
+         93 | Miguel Moreno Ramírez       | miguel.moreno93@ipn.mx
+         95 | Miguel Díaz Cruz            | miguel.diaz95@gmail.com
+         99 | Fernando García Díaz        | fernando.garcia99@hotmail.com
+        110 | Carlos Méndez Moreno        | carlos.mendez110@gmail.com
+        116 | Andrea Gómez Romero         | andrea.gomez116@gmail.com
+        128 | Natalia García Álvarez      | natalia.garcia128@hotmail.com
+        138 | Diego Chávez Ortiz          | diego.chavez138@gmail.com
+        142 | Fernando Jiménez Torres     | fernando.jimenez142@hotmail.com
+        144 | Sofía Flores Vázquez        | sofia.flores144@yahoo.com.mx
+        147 | María López Morales         | maria.lopez147@yahoo.com.mx
+        154 | Héctor Pérez Ruiz           | hector.perez154@yahoo.com.mx
+        158 | Ximena García Castillo      | ximena.garcia158@yahoo.com.mx
+        160 | Camila Vázquez Morales      | camila.vazquez160@outlook.com
+        163 | Mariana Moreno Pérez        | mariana.moreno163@gmail.com
+        171 | Arturo Rodríguez Castillo   | arturo.rodriguez171@outlook.com
+        172 | Paula Vázquez Flores        | paula.vazquez172@outlook.com
+        176 | Juan Ruiz Ramírez           | juan.ruiz176@gmail.com
+        187 | Ximena Chávez Hernández     | ximena.chavez187@ipn.mx
+        190 | Roberto Cruz Chávez         | roberto.cruz190@outlook.com
+        192 | Fernanda Sánchez Ortiz      | fernanda.sanchez192@outlook.com
+        194 | José Jiménez Flores         | jose.jimenez194@outlook.com
+        201 | Ana Cruz Rodríguez          | ana.cruz201@yahoo.com.mx
+        204 | Camila Hernández Aguilar    | camila.hernandez204@yahoo.com.mx
+        214 | Camila Rivera Cruz          | camila.rivera214@outlook.com
+        216 | José Vázquez Álvarez        | jose.vazquez216@gmail.com
+        225 | Carlos Chávez Gómez         | carlos.chavez225@gmail.com
+        227 | José Castillo Romero        | jose.castillo227@hotmail.com
+        231 | Lucía Mendoza Gómez         | lucia.mendoza231@gmail.com
+        239 | Daniela Moreno Gómez        | daniela.moreno239@yahoo.com.mx
+        249 | Arturo Torres Reyes         | arturo.torres249@hotmail.com
+        250 | Paula Moreno Ramírez        | paula.moreno250@outlook.com
+(57 rows)
+
