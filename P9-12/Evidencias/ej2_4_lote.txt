@@ -1,0 +1,20 @@
+CREATE TABLE
+CREATE TABLE
+ pedidos_activos_antes | pedidos_hist_antes | detalles_activos_antes | detalles_hist_antes 
+-----------------------+--------------------+------------------------+---------------------
+                   400 |                  0 |                   1183 |                   0
+(1 row)
+
+BEGIN
+INSERT 0 191
+INSERT 0 559
+ALTER TABLE
+UPDATE 130
+DELETE 559
+DELETE 191
+COMMIT
+ pedidos_activos_despues | pedidos_hist_despues | total_pedidos_conservados | total_detalles_conservados 
+-------------------------+----------------------+---------------------------+----------------------------
+                     209 |                  191 |                       400 |                       1183
+(1 row)
+
