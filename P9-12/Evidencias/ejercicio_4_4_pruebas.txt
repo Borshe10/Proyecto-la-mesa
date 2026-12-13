@@ -1,0 +1,14 @@
+GRANT ROLE
+BEGIN
+SET
+ROLLBACK
+ROLLBACK
+BEGIN
+SET
+CALL
+COMMIT
+ pedidos_tras_call 
+-------------------
+               403
+(1 row)
+

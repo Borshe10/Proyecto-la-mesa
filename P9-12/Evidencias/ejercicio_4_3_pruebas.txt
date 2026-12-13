@@ -1,0 +1,22 @@
+   etapa   |     tabla      | total 
+-----------+----------------+-------
+ 1_INICIAL | pedido         |   401
+ 1_INICIAL | detalle_pedido |  1185
+(2 rows)
+
+CALL
+         etapa          |     tabla      | total 
+------------------------+----------------+-------
+ 2_TRAS_LLAMADA_EXITOSA | pedido         |   402
+ 2_TRAS_LLAMADA_EXITOSA | detalle_pedido |  1186
+(2 rows)
+
+BEGIN
+ROLLBACK
+ROLLBACK
+          etapa           |     tabla      | total 
+--------------------------+----------------+-------
+ 3_TRAS_LLAMADA_RECHAZADA | pedido         |   402
+ 3_TRAS_LLAMADA_RECHAZADA | detalle_pedido |  1186
+(2 rows)
+

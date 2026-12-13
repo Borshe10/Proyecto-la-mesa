@@ -1,0 +1,30 @@
+ id_pedido | total_antes 
+-----------+-------------
+         1 |     3080.10
+(1 row)
+
+DO
+ id_pedido | total_despues_insert 
+-----------+----------------------
+         1 |              3080.10
+(1 row)
+
+ auditorias_antes 
+------------------
+                1
+(1 row)
+
+UPDATE 1
+ auditorias_tras_cambio_sin_precio 
+-----------------------------------
+                                 1
+(1 row)
+
+UPDATE 1
+ auditorias_tras_cambio_precio 
+-------------------------------
+                             2
+(1 row)
+
+BEGIN
+ROLLBACK
